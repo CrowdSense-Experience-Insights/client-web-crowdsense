@@ -2,10 +2,39 @@
   "version": "1.4.5",
   "integration_state_schema": 1,
   "installed_integrations": [
-    "claude"
+    "claude",
+    "codex",
+    "gemini",
+    "grok",
+    "opencode",
+    "copilot"
   ],
   "integration_settings": {
     "claude": {
+      "script": "sh",
+      "invoke_separator": "-"
+    },
+    "codex": {
+      "script": "sh",
+      "raw_options": "--skills",
+      "parsed_options": {
+        "skills": true
+      },
+      "invoke_separator": "-"
+    },
+    "gemini": {
+      "script": "sh",
+      "invoke_separator": "."
+    },
+    "grok": {
+      "script": "sh",
+      "invoke_separator": "-"
+    },
+    "opencode": {
+      "script": "sh",
+      "invoke_separator": "."
+    },
+    "copilot": {
       "script": "sh",
       "invoke_separator": "-"
     }
