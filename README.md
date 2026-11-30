@@ -108,3 +108,12 @@ improve the stability of future releases
 <a href="https://github.com/meshtastic/web/graphs/contributors">
   <img src="https://contrib.rocks/image?repo=meshtastic/web" width="100%"/>
 </a>
+
+<!-- artefact-standard:start -->
+<!-- Generated from the central standard. Edits here are overwritten. -->
+## Brand, specs and agents
+
+- Brand: [`BRAND.md`](BRAND.md) (CrowdSense)
+- Agent instructions: [`AGENTS.md`](AGENTS.md), the same rules for every coding agent
+- Specs: [Spec Kit](https://github.github.com/spec-kit/), checked against [`.specify/memory/constitution.md`](.specify/memory/constitution.md)
+<!-- artefact-standard:end -->
