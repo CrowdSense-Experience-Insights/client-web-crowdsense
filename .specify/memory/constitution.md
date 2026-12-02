@@ -1,6 +1,6 @@
 # CrowdSense Client Web Constitution
 
-This is the CrowdSense first-party fork of the Meshtastic web client (`@meshtastic/web`, GPL-3.0-only, pnpm monorepo). It is a thin constitution: the repo has no CLAUDE.md or AGENTS.md. These rules come from `MODIFICATIONS.md`, the CI config, `package.json` and the contributing guide. The fork's policy file is the CLAUDE.md of the parent meta-repo, `pulse-crowdsense-events`.
+This is the CrowdSense first-party fork of the Meshtastic web client (`@meshtastic/web`, GPL-3.0-only, pnpm monorepo). It is a thin constitution: the repo has no repo-specific agent rules (`AGENTS.md` holds only the shared standard block). These rules come from `MODIFICATIONS.md`, the CI config, `package.json` and the contributing guide. The fork's policy file is the AGENTS.md of the parent meta-repo, `pulse-crowdsense-events`.
 
 ## Core Principles
 
@@ -24,8 +24,15 @@ Commits and branch names use Conventional Commit style (`feat:`, `fix:`, `chore:
 
 _Source: packages/web/CONTRIBUTING.md_
 
+<!-- artefact-standard:start -->
+### Brand (standard for every repo)
+User-facing work (copy, UI, email, decks, documents) follows [`BRAND.md`](../../BRAND.md). Where `BRAND.md` lists an open conflict that the work touches, the plan names the conflict and asks; it does not pick a side.
+
+_Source: BRAND.md, a copy of the central brand guide_
+<!-- artefact-standard:end -->
+
 ## Governance
 
 This constitution is amended by a pull request that edits this file. The PR bumps the version: MAJOR for removing or redefining a principle, MINOR for adding a principle or materially expanding one, PATCH for wording fixes. Reviewers check each plan and PR against these principles. Runtime guidance: `packages/web/CONTRIBUTING.md` for contributors and `MODIFICATIONS.md` for the fork policy.
 
-**Version**: 1.0.0 | **Ratified**: 2026-12-01 | **Last Amended**: 2026-12-01
+**Version**: 1.1.0 | **Ratified**: 2026-12-01 | **Last Amended**: 2026-12-01
