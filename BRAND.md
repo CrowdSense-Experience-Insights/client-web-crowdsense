@@ -17,7 +17,7 @@ CrowdSense is the sensing product in the Artefact Group family. It tells an orga
   - In-page logo slots take the mark or the lockup, theme-aware. Never the tile. Never a text-only "Crowd<span>Sense</span>" where an SVG logo slot exists.
   - Plain text page titles stay text.
 - Clear space: at least 1x the height of the mark on every side. Put the logo in a container on busy backgrounds.
-- Website product names (current): Sense Nodes, Vision Nodes, The Control Room, Companion App, Off-Grid Communications, Digital Signage. "Optic Nodes" is the old name; do not use it.
+- Website product names (current): Flow Nodes, Flow Engine, Sense Nodes, CrowdSense Pulse, The Control Room, Companion App, Off-Grid Communications, Digital Signage.
 
 ## Lines and taglines
 
